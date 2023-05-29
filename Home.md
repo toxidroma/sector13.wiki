@@ -31,8 +31,8 @@ At some point this wiki will hopefully describe
        * Not this one. [Why? (RANT)](https://github.com/toxidroma/sector13/wiki/Why-no-voice-chat%3F)
    * Here, _'RP'_ **does not** mean _'meticulously describing all of your actions as a substitute for performing actions in the video game'_.
 * for server hosts...
-  * ...why **Sector 13** instead of **HL2_RP_**.
-  * ...why _the name_ **Sector 13** instead of **HL2_RP_**.
+  * ...why **Sector 13** instead of **HL2 'RP'**.
+  * ...why _the name_ **Sector 13** instead of **HL2 'RP'**.
   * ...why not literally any other 'RP framework'.
 * for developers...
   * ...why MoonScript and no Lua whatsoever.
