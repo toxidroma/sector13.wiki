@@ -2,7 +2,7 @@
 If you don't know what you're doing, why are you hosting a server?
 
 Whether you know what you're doing or not,
-# here's why you shouldn't do that if your goal is 'RP'
+# Here's why you shouldn't do that if your goal is 'RP'
 * In tabletop roleplaying (like `Dungeons n' Dragons` or something), every player more-or-less knows every other player 
 * In 'GMod RP', it's usually ambiguous as to who plays who
   * 'GMod RP' tends to serve a LOT more people than TTRPGs (tabletop roleplaying games) do
