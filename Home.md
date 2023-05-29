@@ -19,17 +19,17 @@ At some point this wiki will hopefully describe
             * +duck (CTRL)
             * +speed (SHIFT)
             * ...and more; really, ALMOST EVERY keybind
- * ...what to do.
-   * **Game mechanics** are critical and inseparable from how all this plays out.
-     * In direct contrast to every 'GMod RP' I've ever heard of, this one is designed as much as possible to function automatically with as little _admin_ intervention or babysitting as possible; the game should not ever necessitate some badge wielding fancy pants in order for players to have even basic goals.
- * ...how to _RP_ on this.
-   * There is a common misconception that game mechanics are incongruent with a serious roleplaying atmosphere, or that it somehow means it is a 'Semi-Serious' environment.
-     * In fact, this game aims for the greatest degree of immersion in the roleplaying atmosphere, while also being _entirely_ mechanically driven.
-       * The mechanics are what creates a majority of that immersion.
-     * Many 'GMod RP' projects I'm aware of that include game mechanics _allow voice chat_.
-       * More likely than not, this is why they are hard to take seriously.
-       * Not this one. [Why? (RANT)](https://github.com/toxidroma/sector13/wiki/Why-no-voice-chat%3F)
-   * Here, _'RP'_ **does not** mean _'meticulously describing all of your actions as a substitute for performing actions in the video game'_.
+   * ...what to do.
+     * **Game mechanics** are critical and inseparable from how all this plays out.
+       * In direct contrast to every 'GMod RP' I've ever heard of, this one is designed as much as possible to function automatically with as little _admin_ intervention or babysitting as possible; the game should not ever necessitate some badge wielding fancy pants in order for players to have even basic goals.
+   * ...how to _RP_ on this.
+     * There is a common misconception that game mechanics are incongruent with a serious roleplaying atmosphere, or that it somehow means it is a 'Semi-Serious' environment.
+       * In fact, this game aims for the greatest degree of immersion in the roleplaying atmosphere, while also being _entirely_ mechanically driven.
+         * The mechanics are what creates a majority of that immersion.
+       * Many 'GMod RP' projects I'm aware of that include game mechanics _allow voice chat_.
+         * More likely than not, this is why they are hard to take seriously.
+         * Not this one. [Why? (RANT)](https://github.com/toxidroma/sector13/wiki/Why-no-voice-chat%3F)
+     * Here, _'RP'_ **does not** mean _'meticulously describing all of your actions as a substitute for performing actions in the video game'_.
 * for server hosts...
   * ...why **Sector 13** instead of **HL2 'RP'**.
   * ...why _the name_ **Sector 13** instead of **HL2 'RP'**.
